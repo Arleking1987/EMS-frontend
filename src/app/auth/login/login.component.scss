@@ -1,0 +1,114 @@
+.login-container {
+  display: flex;
+  flex-direction: column; 
+  justify-content: center; 
+  align-items: center; 
+  height: 100vh; 
+  background: url('/assets/images/Login_image.png') no-repeat center center; 
+  background-size: cover; 
+}
+
+.login-title {
+  align-self: flex-start; 
+  margin-left: 12%;
+  margin-bottom: 5rem;
+  margin-top: -2rem; 
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: #ffffff;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+  font-family: 'Roboto', sans-serif;
+  text-align: center; 
+  padding-left: 26%; 
+}
+
+
+@media (max-width: 1200px) {
+  .login-title {
+    padding-left: 15%; 
+  }
+}
+
+.login-card {
+  width: 350px;
+  min-height: 380px;
+  padding: 2rem;
+  border-radius: 16px; 
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15); 
+  background: linear-gradient(135deg, #8cb3dd 0%, #f0f4f8 100%);
+  font-family: 'Roboto', sans-serif;
+  text-align: center; 
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  backdrop-filter: blur(6px);
+  
+}
+
+.error { color: #e74c3c; margin-bottom: .75rem; }
+
+:host ::ng-deep .p-card {
+  border-radius: 16px;
+}
+
+.p-field {
+  margin-bottom: 1.5rem;
+}
+
+.p-field label {
+  font-weight: bold;
+  color: #ffffff; 
+}
+
+
+.p-field input, .p-field p-password {
+  width: 100%; 
+  padding: 0.75rem;
+  border: 1px solid #d9d9d9; 
+  border-radius: 8px; 
+  background: #ffffff; 
+  color: #000000; 
+  font-size: 1rem;
+  box-sizing: border-box; 
+}
+
+
+.p-password {
+  width: 100%; 
+}
+
+.p-field button {
+  width: 100%;
+  padding: 0.75rem;
+  border: none;
+  border-radius: 8px; 
+  background: #113d60; 
+  color: #ffffff; 
+  font-weight: bold;
+  font-size: 1rem;
+  margin-top: 3rem;
+  cursor: pointer;
+}
+
+.p-field button:hover {
+  background: #05294b; 
+}
+
+.p-field p-password {
+  margin-bottom: 0.5rem;
+}
+
+.forgot-password {
+  margin-top: 1rem;
+  font-size: 0.875rem; 
+  color: #007ad9; 
+  text-decoration: underline; 
+  cursor: pointer;
+}
+
+.forgot-password:hover {
+  color: #005bb5; 
+}
+
+
+.login-card .p-field {
+  margin-top: 3rem; 
+}

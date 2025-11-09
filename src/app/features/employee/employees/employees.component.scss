@@ -1,0 +1,52 @@
+/* ...existing styles... */
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+:host {
+  font-family: 'Roboto', sans-serif;
+}
+
+/* Estilo para el formulario de agregar empleado */
+:host ::ng-deep .p-dialog .p-dialog-content {
+  background: linear-gradient(135deg, #8cb3dd 0%, #f0f4f8 100%) !important;
+  width: 500px !important;
+  height: 340px !important;
+  border-radius: 8px;
+  padding: 1rem;
+}
+
+/* Separar cada input con su label */
+:host ::ng-deep .p-dialog .p-fluid .field {
+  margin-bottom: 1.5rem;
+}
+
+/* Alinear inputs y separarlos de los labels */
+:host ::ng-deep .p-dialog .p-fluid .field {
+  display: flex;
+  align-items: center;
+}
+
+:host ::ng-deep .p-dialog .p-fluid .field label {
+  flex: 0 0 150px; /* Ancho fijo para los labels */
+  margin-right: 1rem; /* Espaciado entre label e input */
+}
+
+:host ::ng-deep .p-dialog .p-fluid .field input {
+  flex: 1; /* Los inputs ocuparán el resto del espacio */
+  border-radius: 8px;
+  background-color: #e6eef5;
+  border: 1px solid #b0c4de;
+   height: 1.5rem;
+}
+
+/* Ajustar separación y tamaño de los botones fuera de p-footer */
+:host ::ng-deep .p-dialog button {
+  margin-right: 1rem;
+  width: 150px;
+}
+
+/* Cambiar el color del botón de agregar nuevo empleado */
+:host ::ng-deep .employee-actions button {
+  background-color: #123d5f;
+  color: white;
+}

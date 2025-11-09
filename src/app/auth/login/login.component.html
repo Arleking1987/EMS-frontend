@@ -1,0 +1,22 @@
+<div class="login-container">
+  <div class="login-title">Sistema de gestión de empleados</div>
+  <p-card header="Iniciar Sesión" class="login-card">
+  <p *ngIf="errorMessage" class="error">{{ errorMessage }}</p>
+    <form [formGroup]="loginForm" (ngSubmit)="onSubmit()">
+      <div class="p-fluid">
+        <div class="p-field">
+          <input id="username" type="text" pInputText formControlName="username" placeholder="Usuario" />
+        </div>
+
+        <div class="p-field">
+          <p-password formControlName="password" [feedback]="false" placeholder="Contraseña"></p-password>
+        </div>
+
+        <div class="p-field">
+          <button pButton type="submit" label="Ingresar" [loading]="loading" class="p-button-primary w-full"></button>
+        </div>
+      </div>
+    </form>
+  </p-card>
+</div>
+
